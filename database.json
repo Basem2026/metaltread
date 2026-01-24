@@ -1,0 +1,275 @@
+{
+  "users": [
+    {
+      "id": "demo_user_001",
+      "name": "أحمد محمد",
+      "email": "client@example.com",
+      "phone": "+201234567890",
+      "password": "123456",
+      "role": "user",
+      "balance": 5000.00,
+      "wallet": {
+        "USD": 1000.00,
+        "USDT": 2000.00,
+        "BTC": 0.05,
+        "ETH": 2.5,
+        "BNB": 10.00,
+        "EGP": 5000.00
+      },
+      "affiliateCode": "USER2024",
+      "referredBy": null,
+      "referralCount": 3,
+      "referralEarnings": 150.00,
+      "status": "active",
+      "verified": true,
+      "createdAt": "2024-01-01T10:00:00.000Z",
+      "lastLogin": "2024-01-24T10:00:00.000Z",
+      "lastActivity": "2024-01-24T10:00:00.000Z"
+    },
+    {
+      "id": "admin_user_001",
+      "name": "مدير النظام",
+      "email": "admin@metaltrader.com",
+      "phone": "+201112223344",
+      "password": "admin123",
+      "role": "admin",
+      "balance": 100000.00,
+      "wallet": {
+        "USD": 50000.00,
+        "USDT": 50000.00,
+        "BTC": 5.00,
+        "ETH": 100.00,
+        "BNB": 500.00,
+        "EGP": 100000.00
+      },
+      "affiliateCode": "ADMIN001",
+      "referredBy": null,
+      "referralCount": 50,
+      "referralEarnings": 5000.00,
+      "status": "active",
+      "verified": true,
+      "createdAt": "2024-01-01T08:00:00.000Z",
+      "lastLogin": "2024-01-24T10:00:00.000Z",
+      "lastActivity": "2024-01-24T10:00:00.000Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx_001",
+      "userId": "demo_user_001",
+      "type": "deposit",
+      "method": "vodafone",
+      "amount": 1000,
+      "currency": "USD",
+      "status": "completed",
+      "fee": 0,
+      "netAmount": 1000,
+      "details": {
+        "localAmount": 48500,
+        "localCurrency": "EGP",
+        "phone": "01012345678"
+      },
+      "createdAt": "2024-01-23T10:00:00.000Z",
+      "completedAt": "2024-01-23T10:05:00.000Z"
+    },
+    {
+      "id": "tx_002",
+      "userId": "demo_user_001",
+      "type": "crypto_deposit",
+      "method": "USDT",
+      "amount": 500,
+      "currency": "USDT",
+      "status": "completed",
+      "fee": 0,
+      "netAmount": 500,
+      "details": {
+        "address": "TXYZ1234567890abcdefghijklmnopqrstuvw",
+        "txid": "0x1234567890abcdef"
+      },
+      "createdAt": "2024-01-22T10:00:00.000Z",
+      "completedAt": "2024-01-22T10:15:00.000Z"
+    },
+    {
+      "id": "tx_003",
+      "userId": "demo_user_001",
+      "type": "p2p_buy",
+      "method": "vodafone",
+      "amount": 200,
+      "currency": "USDT",
+      "status": "completed",
+      "fee": 1,
+      "netAmount": 199,
+      "details": {
+        "localAmount": 9700,
+        "localCurrency": "EGP",
+        "rate": 48.50
+      },
+      "createdAt": "2024-01-21T10:00:00.000Z",
+      "completedAt": "2024-01-21T10:10:00.000Z"
+    },
+    {
+      "id": "tx_004",
+      "userId": "demo_user_001",
+      "type": "withdraw",
+      "method": "vodafone",
+      "amount": 300,
+      "currency": "USD",
+      "status": "completed",
+      "fee": 3,
+      "netAmount": 297,
+      "details": {
+        "phone": "01098765432",
+        "receivedAmount": 14404.5,
+        "receivedCurrency": "EGP"
+      },
+      "createdAt": "2024-01-20T10:00:00.000Z",
+      "completedAt": "2024-01-20T14:00:00.000Z"
+    }
+  ],
+  "deposits": [
+    {
+      "id": "tx_001",
+      "userId": "demo_user_001",
+      "type": "deposit",
+      "method": "vodafone",
+      "amount": 1000,
+      "currency": "USD",
+      "status": "completed",
+      "fee": 0,
+      "netAmount": 1000,
+      "details": {
+        "localAmount": 48500,
+        "localCurrency": "EGP",
+        "phone": "01012345678"
+      },
+      "createdAt": "2024-01-23T10:00:00.000Z",
+      "completedAt": "2024-01-23T10:05:00.000Z"
+    },
+    {
+      "id": "tx_002",
+      "userId": "demo_user_001",
+      "type": "crypto_deposit",
+      "method": "USDT",
+      "amount": 500,
+      "currency": "USDT",
+      "status": "completed",
+      "fee": 0,
+      "netAmount": 500,
+      "details": {
+        "address": "TXYZ1234567890abcdefghijklmnopqrstuvw",
+        "txid": "0x1234567890abcdef"
+      },
+      "createdAt": "2024-01-22T10:00:00.000Z",
+      "completedAt": "2024-01-22T10:15:00.000Z"
+    },
+    {
+      "id": "tx_003",
+      "userId": "demo_user_001",
+      "type": "p2p_buy",
+      "method": "vodafone",
+      "amount": 200,
+      "currency": "USDT",
+      "status": "completed",
+      "fee": 1,
+      "netAmount": 199,
+      "details": {
+        "localAmount": 9700,
+        "localCurrency": "EGP",
+        "rate": 48.50
+      },
+      "createdAt": "2024-01-21T10:00:00.000Z",
+      "completedAt": "2024-01-21T10:10:00.000Z"
+    }
+  ],
+  "withdrawals": [
+    {
+      "id": "tx_004",
+      "userId": "demo_user_001",
+      "type": "withdraw",
+      "method": "vodafone",
+      "amount": 300,
+      "currency": "USD",
+      "status": "completed",
+      "fee": 3,
+      "netAmount": 297,
+      "details": {
+        "phone": "01098765432",
+        "receivedAmount": 14404.5,
+        "receivedCurrency": "EGP"
+      },
+      "createdAt": "2024-01-20T10:00:00.000Z",
+      "completedAt": "2024-01-20T14:00:00.000Z"
+    }
+  ],
+  "affiliates": [
+    {
+      "id": "aff_001",
+      "userId": "demo_user_001",
+      "referralCode": "USER2024",
+      "referrals": [
+        {
+          "userId": "ref_user_001",
+          "email": "user1@example.com",
+          "name": "محمد أحمد",
+          "joinedAt": "2024-01-21T10:00:00.000Z",
+          "firstDeposit": 500,
+          "commission": 50
+        },
+        {
+          "userId": "ref_user_002",
+          "email": "user2@example.com",
+          "name": "علي محمود",
+          "joinedAt": "2024-01-22T10:00:00.000Z",
+          "firstDeposit": 1000,
+          "commission": 100
+        }
+      ],
+      "totalEarnings": 150,
+      "availableEarnings": 150,
+      "withdrawnEarnings": 0,
+      "createdAt": "2024-01-01T10:00:00.000Z"
+    }
+  ],
+  "settings": {
+    "exchangeRates": {
+      "EGP": 48.50,
+      "SAR": 3.75,
+      "AED": 3.67,
+      "USD": 1.00
+    },
+    "depositAddresses": {
+      "vodafone": "010 1234 5678",
+      "banks": [
+        {
+          "name": "البنك الأهلي المصري",
+          "accountName": "شركة ميتال ترادر للتداول",
+          "accountNumber": "123456789012345",
+          "iban": "EG12345678901234567890123456"
+        }
+      ],
+      "crypto": {
+        "USDT": "TXYZ1234567890abcdefghijklmnopqrstuvw",
+        "BTC": "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
+        "ETH": "0x742d35Cc6634C0532925a3b844Bc9e8f5a5b4a3d",
+        "BNB": "bnb1qxy2kgdygjrsqtzq2n0yrf2955y5fq9q3pmy5q"
+      }
+    },
+    "fees": {
+      "deposit": 0,
+      "withdraw": 1,
+      "trade": 0.1,
+      "p2p": 0.5
+    },
+    "limits": {
+      "minDeposit": 100,
+      "minWithdraw": 10,
+      "maxWithdraw": 10000
+    },
+    "affiliate": {
+      "commissionRate": 10,
+      "level2Rate": 5,
+      "level3Rate": 2,
+      "minPayout": 50
+    }
+  }
+}
